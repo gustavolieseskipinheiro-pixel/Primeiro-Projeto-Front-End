@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR
+">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>html</title>
+</head>
+<body>
+    <header>
+        <h1>pesquisa online</h1>
+    </header> 
+
+    <section>
+        <form action="" method = "get">
+
+            <!-- DADOS PESSOAIS -->
+            <label for="userName">Nome</label>
+            <input type="text" name="userName">
+            
+            <label for="age">Idade</label>
+            <input type="number" name="age" min="12" max="100" required>
+            
+            <label for="birthDate"> data de nascimento</label>
+            <input type="date" name="birthDate">
+            
+            <label for="userEmail">Email</label>
+            <input type="email" name="userEmail" required>
+
+            <label for="userPhoneNumber"> Telefone</label>
+            <input type="tel" name="userPhoneNumber" pattern="[0-9] {11}" placeholder="DDD + numero sem espaços ou hifen">
+
+            <input type="file" accept="imagem/*">
+            
+            
+            <button type="submit">Enviar </button>
+
+        </form>
+    </section>
+</body>
+</html>
